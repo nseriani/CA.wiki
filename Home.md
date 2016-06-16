@@ -1,0 +1,9 @@
+Welcome to the CA wiki!
+
+Paolo
+*  Muovere la parte che fa PACK - UNPACK nel nearest neighbour;
+*  FCC: check: solo 3D;
+*  eliminare 'center' come campo del tipo, convertirlo dopo la lettura informato uguale a 'manual';
+*  ripristinare input case-sensitive;
+*  seed_in_state_ind funziona solo per SC, pero` non c'e` check sul latticetype e non c'e` check su isize (o S);
+*  honeycomb usato come latticetype e come opzione SC: decidersi;
