@@ -1,6 +1,6 @@
 Welcome to the CA wiki!
 
-Paolo
+Paolo (To do by 24.VI.2016)
 *  Muovere la parte che fa PACK - UNPACK nel nearest neighbour;
 *  FCC: check: solo 3D;
 *  eliminare 'center' come campo del tipo, convertirlo dopo la lettura informato uguale a 'manual';
